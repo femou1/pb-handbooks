@@ -1,12 +1,12 @@
-yoshifan0312 | 2026-10-13 09:43:38 UTC | #1
+yoshifan0312 | 2026-11-25 17:03:29 UTC | #1
 
 <div align="center">
 
 ![PBST Logo](upload://my7KY0YvZCloxEz9WUdg7RQ4ktP.png)
 
-</div> 
+</div>
 
- [<div align="center"><h1> Pinewood Builders Security Team </h1></div>](https://www.roblox.com/communities/645836/Pinewood-Builders-Security-Team#!/)
+[ Pinewood Builders Security Team ](https://www.roblox.com/communities/645836/Pinewood-Builders-Security-Team#!/)
 
 The following document is the official handbook of the Pinewood Builders Security Team, written by the Trainers. Please read it carefully. Any changes to this handbook will be made clear.
 
@@ -15,17 +15,9 @@ PBST is the private paramilitary force of Pinewood Builders. PBST protects the f
 We band together as a team, together we are an unstoppable force.
 
 **🛡️Fear No Evil**
-`Last Update:` 13 October
-Warning System, Rogue Users:
--Reworded paragraphs
-Pings:
--Removed ping restriction on Trainees and Cadets
-Security Rewards:
--Lowered number of Defender of the Week winners per week from 3 to 1
-Trainings:
--XYLEM Builder+ may host PBST trainings with Trainer+ permission
-Raid Responses:
--Added raid delegation to Tier 3+
+`Last Update:` 25 November
+-Added On-Duty Poster
+-Added weekly Mass Evaluations
 
 <div align="center"><h1>General Reminders</h1></div>
 
@@ -49,6 +41,8 @@ Raid Responses:
 
 <div align="center"><h1>Going On-Duty</h1></div>
 
+![image|690x388](upload://rtp5fa9oTdUxwGEzwqkjcpdlKYX.jpeg)
+
 In order to be properly recognized as a Security Officer, you must fulfill the proper requirements to be on-duty.
 
 **The requirements for being on-duty are:**
@@ -69,11 +63,11 @@ In order to be properly recognized as a Security Officer, you must fulfill the p
 
 * The reactor core suit found near the decontamination area (spacesuit).
 
-*  When you're on-duty, you can then grab PBST tools from the PBST loadout givers in facilities such as PBCC, PBSTAC, PBRF, and more. PBST weapons are not required to be on-duty for PBST.
+* When you're on-duty, you can then grab PBST tools from the PBST loadout givers in facilities such as PBCC, PBSTAC, PBRF, and more. PBST weapons are not required to be on-duty for PBST.
 
-*  You can use credit and OP weapons on-duty (just like you can use any other credit store tool).
+* You can use credit and OP weapons on-duty (just like you can use any other credit store tool).
 
-*  You may not use TMS and PET sub-group tools while on-duty for PBST. This is a violation of the Security handbook in addition to a violation of TMS/PET handbooks, respectively.
+* You may not use TMS and PET sub-group tools while on-duty for PBST. This is a violation of the Security handbook in addition to a violation of TMS/PET handbooks, respectively.
 
 * It is discouraged to wear TMS uniforms as PBST.
 
@@ -90,7 +84,6 @@ In order to be properly recognized as a Security Officer, you must fulfill the p
 The following section outlines some important information for those who are on-duty for PBST that are otherwise not specified in other sections of the handbook.
 
 [details="Weapon Use"]
-
 Be very sure to use your weapons responsibly while on PBST duty. Do not use PBST Weapons to randomly kill players or to cause a meltdown or freezedown, the only exception being if TMS is hosting a reverse raid or a Trainer gives a direct order.
 
 You also cannot use tools & weapons from other Pinewood subgroups like PET or TMS while on duty as PBST. Make sure they’re not in your inventory. If you use non-PBST weapons on duty, such as OP weapons or credit-earned guns, you will still have to follow the same rules as if they were PBST weapons.
@@ -100,7 +93,6 @@ You also cannot use tools & weapons from other Pinewood subgroups like PET or TM
 [/details]
 
 [details="Warning System"]
-
 While on-duty as PBST, you are mandated to protect Pinewood facilities, defend visitors from attackers, and prevent chaos.
 
 In incidents such as a meltdown or freezedown, always give a warning first. If it is needed, a Taser can be used when warning someone. Warnings may also be given for wholly endangering the facility in other ways, such as allowing the pressure to reach critical levels in PBOP.
@@ -120,7 +112,7 @@ You should also give a warning to people who are touching core controls such as 
 
 If unprepared for blackouts, lack of fuel for the emergency generators at PBCC can result in uncontrollable heating. Outside of blackout events, you may kill visitors after a single warning for turning on the PBCC emergency generators if it is disadvantageous to protecting the core (that is: if the core is not approaching freezedown
 
-It is a warnable offense to activate the fire suppression system. This means you are required to give one warning to anyone if it is activated falsely. 
+It is a warnable offense to activate the fire suppression system. This means you are required to give one warning to anyone if it is activated falsely.
 
 In the case that a button is pushed with several people within proximity of the button, you may warn the entire group.
 
@@ -161,38 +153,39 @@ There are some exceptions where you do not need to provide a warning before shoo
 [/details]
 
 [details="Acronyms and Terms"]
-
 **Acronyms:**
-- PB / PBST / TMS / PET / PIA - Pinewood subgroup names
 
-- T1 / T2 / T3 / ET / SD - Shortened PBST rank names
+* PB / PBST / TMS / PET / PIA - Pinewood subgroup names
 
-- RK - Random killing
+* T1 / T2 / T3 / ET / SD - Shortened PBST rank names
 
-- MRK - Mass random killing
+* RK - Random killing
 
-- SK - Spawnkilling
+* MRK - Mass random killing
 
-- KOS: Kill-on-Sight
+* SK - Spawnkilling
 
-- YSR: Yes Survivor Run
+* KOS: Kill-on-Sight
 
-- NSR: No Survivor Run
+* YSR: Yes Survivor Run
 
-- RP - Shorthand for **Reactor Power** in PBCC
+* NSR: No Survivor Run
 
-- AC - Shorthand for the **Admin Control** room's coolant button in PBCC
+* RP - Shorthand for **Reactor Power** in PBCC
 
-- CS - Shorthand for **Coolant Sector** in PBCC (coolant pumps and coolant generation)
+* AC - Shorthand for the **Admin Control** room's coolant button in PBCC
+
+* CS - Shorthand for **Coolant Sector** in PBCC (coolant pumps and coolant generation)
 
 **Terms:**
-- Kill-on-Sight: A status given by T3+ to people in-game. People "on KOS" must be killed immediately. Note that there are overriding exceptions (one example: no spawnkilling).
 
-- Random killing: For neutrals, attacking anyone unless done self-defense. For PBST, attacking anyone unless allowed by the PBST handbook.
+* Kill-on-Sight: A status given by T3+ to people in-game. People "on KOS" must be killed immediately. Note that there are overriding exceptions (one example: no spawnkilling).
 
-- Mass random killing: killing a large amount of people for the sake of killing them.
+* Random killing: For neutrals, attacking anyone unless done self-defense. For PBST, attacking anyone unless allowed by the PBST handbook.
 
-- Spawnkilling: killing people inside spawn or exiting it.
+* Mass random killing: killing a large amount of people for the sake of killing them.
+
+* Spawnkilling: killing people inside spawn or exiting it.
 
 **Reminder that MRKing and spawnkilling is against the game rules, even if you're not on-duty.**
 More information in Pinewood Builders Game Rules: https://devforum.roblox.com/t/pinewood-builders-game-rules/907637
@@ -200,7 +193,6 @@ More information in Pinewood Builders Game Rules: https://devforum.roblox.com/t/
 [/details]
 
 [details="Automatic Kill-on-Sight"]
-
 The following list shows those who will automatically be on KOS, without the need of a T3+ declaring it:
 
 * On-duty TMS (TMS ranktag + uniform/hazmat suit/reactor suit/fire suit, Inquisitors+: ranktag).
@@ -218,7 +210,6 @@ The following list shows those who will automatically be on KOS, without the nee
 [/details]
 
 [details="Cross Kill-on-Sight"]
-
 During events, anyone put on KOS for PET are also automatically on KOS for PBST unless the KOS is deliberately removed for PBST by an Elite Tier+. This mechanic is called a Cross KOS. Conversely, during events, anyone put on PBST KOS is also on PET KOS by default.
 
 PET Lieutenants+ cannot call a Cross-KOS if they are attending as PBST and are not Elite Tier+ in PBST, and PBST Elite Tier+ cannot do the same as on-duty PET if they are not PET Lieutenants+ in PET.
@@ -226,7 +217,6 @@ PET Lieutenants+ cannot call a Cross-KOS if they are attending as PBST and are n
 [/details]
 
 [details="Automatic Restriction"]
-
 During the e-coolant phase, PBST can kill visitors inside e-coolant at will. You may choose to not kill neutrals in e-coolant if you believe they pose no risk, however, don’t obstruct fellow PBST members if they choose to do otherwise.
 
 During an on‑going missile event, the Satellite Uplink/Control room is automatically room‑restricted whenever an official event is active (PBST patrols, Raid Responses, or PET Patrol Support).
@@ -234,7 +224,6 @@ During an on‑going missile event, the Satellite Uplink/Control room is automat
 [/details]
 
 [details="Room Restriction"]
-
 Room restrictions are designed to curtail distractions caused by visitors in times of need. They are authorized by SD+, with ET+ being able to declare them only during on-going raids/patrols. Room restrictions apply to a specific area in the room restriction announcement. Unless specified otherwise, the following conditions for room restrictions apply by default:
 
 • One warning must be issued to all trespassers (unless stated otherwise)
@@ -248,7 +237,6 @@ When a room restriction is not declared, you may never warn a visitor to leave a
 [/details]
 
 [details="Pings"]
-
 To open the pings menu in PBCC, click the "Pings" icon in the top-left corner, use the keyboard shortcut "V", or click the middle mouse button.
 
 Pings help you communicate with other on-duty PBST members by displaying an icon and playing a sound effect.
@@ -262,25 +250,24 @@ Hosts reserve the right to block users from pinging in case of ping misuse.
 [/details]
 
 [details="Sentry Rules"]
-
 **There are a few rules regarding the PBST's Portable Sentry tool:**
 
 **-** Destroying a PBST sentry (or a hacked TMS sentry) as PBST is prohibited without the permission of the sentry owner, or the highest-ranking on-duty PBST member on the server if the owner is not present.
 
- **-** Restocking and repairing allied sentries is recommended whenever possible.
+**-** Restocking and repairing allied sentries is recommended whenever possible.
 
-**-** Neutrals attacking PBST sentries on purpose can be killed and do not need 
- to be given a warning in this case.
+**-** Neutrals attacking PBST sentries on purpose can be killed and do not need
+to be given a warning in this case.
 
 [/details]
 
 [details="Patrol Remittance"]
-
-***[COMMUNICATION SERVER ONLY]***
+***\[COMMUNICATION SERVER ONLY\]***
 
 With the use of the Patrol Remittance system, you can submit a video of yourself patrolling as PBST and earn points. To get started please use the dedicated forum in the communication server to start the process.
 
 **Rules:**
+
 * Do **NOT** abuse this system, you'll be blacklisted from this feature if you do so;
 * You may not submit videos from official events
 * There's a **4 day cooldown** per request;
@@ -289,17 +276,18 @@ With the use of the Patrol Remittance system, you can submit a video of yourself
 * The video should not be cut at all, you must show the entire duration you were patrolling for;
 * Rules can be added at any time
 
-**The point scale for PRs is as follows:** 
+**The point scale for PRs is as follows:**
+
 * **15** minutes = **2** points
 * **25** minutes = **3** points
 
 [/details]
 
 [details="Reward Requests"]
-
 Saw a fellow Security member do their job very well? Request a reward for them. In the Communication Server, please use the dedicated channel in order to request a reward to someone else for showing a good performance outside of PBST events.
 
 Reward request rules:
+
 1. You can only request a reward for someone in your rank or under your rank.
 2. The rank-tag and the uniform of the person concerned must be clearly visible in the screenshot.
 3. You must be at least Cadet+
@@ -311,17 +299,16 @@ Reward request rules:
 [/details]
 
 [details="Rogue Users"]
-
 On-duty Security members do not have immunity when it comes to fulfilling the goals of PBST - protecting Pinewood facilities, defending visitors from attackers, and preventing chaos. If an on-duty Security member obstructs these goals, they are subject to the same warning system as visitors (including warning exemptions during critical situations). If you see the same Security member continuing to break rules even after being warned, request a punishment request.
 
-In order to report a rulebreaker, please use the dedicated forum in the 
+In order to report a rulebreaker, please use the dedicated forum in the
 Communications Server to send a handbook violation report. Like Reward Requests, you'll need very good evidence of the person committing violations, as well as proof that you've warned them.
 
 If a **Tier or higher** is being abusive with their weapons, record the evidence and send it to an SD+.
 
 ---
 
-Exploiting is using any external program to alter gameplay, such as macros, and Lua injectors/executors. Exploiting is against the Roblox Community Standards and Pinewood Builders Game rules. 
+Exploiting is using any external program to alter gameplay, such as macros, and Lua injectors/executors. Exploiting is against the Roblox Community Standards and Pinewood Builders Game rules.
 
 If the person is breaking PB Game rules and is still in the server, run the command "!call" in chat and call for PIA. Once the PIA joins, ***DO NOT*** **let others know of their presence in chat.** Although keep in mind that **exploiters are on Kill-on-Sight** and you should kill them.
 
@@ -332,7 +319,6 @@ If the person leaves before you had time to call PIA, you can instead use the de
 [/details]
 
 [details="Tier 2/3 Consensus"]
-
 When qualifying for a promotion to Tier 2 and Tier 3, ET+ will review your behavior for the status of a ranked member again.
 
 If the consensus for a promotion to Tier 2 or Tier 3 is failed, you will be demoted to the rank of Cadet since, by confirming that a promotion to Tier 2/Tier 3 isn’t appropriate, you are unfit to have the maturity required for these ranks.
@@ -342,7 +328,6 @@ Previous ranked members that left on good terms and wish to return to their prev
 [/details]
 
 [details="Coolant"]
-
 The coolant is the most powerful and most vulnerable core control, and everything needs to be right to keep it going.
 
 * Coolant pumps must be on.
@@ -358,7 +343,6 @@ Additionally, the coolant pipe at the mainframe can be sabotaged, reducing its c
 [/details]
 
 [details="E-Coolant"]
-
 If a meltdown does occur, go to the Emergency Coolant at Sector G to try to rescue the core. Use the Security Code to get in (5334118) and bring the rods to levels between **69% and 81%**. Keep as many rods as possible within green range until the timer hits 0.
 
 **Success rates and core temp vary depending on how many rods are correctly filled:**
@@ -376,7 +360,6 @@ Remember that E-coolant should be used as **last chance** to save the facility s
 [/details]
 
 [details="Evacuation Procedure"]
-
 Besides protecting the facility, safeguarding visitors is a core responsibility of PBST, especially during crises. In PBCC, the meltdown/freezedown evacuation procedure requires escape by one of the eight rockets in the launch silos. As on-duty PBST, you are required to help visitors navigate to the rockets, protect visitors from threats, and launch rockets occupied by visitors.
 
 As on-duty PBST, you may NEVER prioritize your own safety over the safety of visitors. However, escape by rockets is permissible if there's no realistic expectation of survivors existing and/or arriving in time (last moments before explosion or a private-server event).
@@ -384,19 +367,16 @@ As on-duty PBST, you may NEVER prioritize your own safety over the safety of vis
 [/details]
 
 [details="Revenge Killing"]
-
 Never revenge kill someone that is no longer a threat simply because of the fact that they've killed you in a previous server or event.
 
 [/details]
 
 [details="Taser Use"]
-
 Even though the taser is a non-deadly weapon, **it can only be used** if a deadly weapon can be used, **OR** if you are warning someone. Outside of the this rule, the taser can still be used to remove people from vehicle seats in order to delete them (a nuke train about to explode) or to prevent people from blocking buttons you want to access. You are not required to give warnings for use of this non-lethal weapon if allowed.
 
 [/details]
 
 [details="Teamswitching"]
-
 During events you are **NOT allowed to switch the team** you are attending as under any circumstance. Doing so will result in a point deduction in PBST along with ending up on Kill on Sight.
 
 Teamswitching refers to switching from PBST to be PET, TMS, or an anti-core neutral (or vice-versa).
@@ -406,7 +386,6 @@ Teamswitching refers to switching from PBST to be PET, TMS, or an anti-core neut
 [/details]
 
 [details="Trains"]
-
 PBST can clean up derailed trains if they’re blocking the tracks, preventing other trains from going by. Find the driver’s seat and sit on it, then click “remove train”. You are free to use your taser if somebody is still in the driver’s seat and refuses to remove the train themself.
 
 Nuke trains are an additional danger since the nukes can explode, killing everyone nearby. Remove these trains as quickly as possible if any nukes are flashing red. If you see someone trying to explode a nuke train on purpose, you can kill that person without warning.
@@ -416,7 +395,6 @@ Nuke trains are an additional danger since the nukes can explode, killing everyo
 [/details]
 
 [details="Glitching"]
-
 Glitching is completely disallowed no matter how miniscule it is while you are on-duty for PBST.
 
 Examples of glitches include:
@@ -443,7 +421,6 @@ Security members are not allowed to be mutants whilst on duty.
 To rank up in the group, you need PBST points, which you can earn in various different ways. You can view your point stats with the in-game `!mypoints` command. Listed below are all of the achievable ranks in PBST.
 
 [details="Trainee"]
-
 # Trainee
 
 The classic entry rank for PBST.
@@ -457,16 +434,15 @@ The classic entry rank for PBST.
 [/details]
 
 [details="Cadet"]
- 
 # Cadet
 
-This is the first achievable rank past the entry rank in PBST. This rank will prove your willingness to ascend further in the community by distinguishing yourself from new members. You will be provided new weapons in order to mark your way to the first Tier rank. 
+This is the first achievable rank past the entry rank in PBST. This rank will prove your willingness to ascend further in the community by distinguishing yourself from new members. You will be provided new weapons in order to mark your way to the first Tier rank.
 
-**Requirements:** 
+**Requirements:**
 
 Get 20 Points (keep in mind PBCC credits **are not** PBST divisional points).
 
- **Tools:**
+**Tools:**
 
 * **Increased Damage PBST Baton** - Deals minimal damage against players
 
@@ -479,7 +455,6 @@ Get 20 Points (keep in mind PBCC credits **are not** PBST divisional points).
 [/details]
 
 [details="Tier 1"]
-
 # Tier 1
 
 Ascending further, Tier 1 are granted a PBST Pistol and a ranked baton which deal a decent amount of damage to players
@@ -500,7 +475,6 @@ Pass the Tier 1 Evaluation
 
 Phase 3 can also be done via the [Quiz game](https://www.roblox.com/games/17183476605/PBST-Quiz-Hub)
 
-
 After the full evaluation is done, a proper consensus check will take place by ET+ to determine whether you are suitable enough for the Tier 1 rank. (This can take up to 48 hours to complete)
 
 **Tools:**
@@ -520,7 +494,6 @@ After the full evaluation is done, a proper consensus check will take place by E
 [/details]
 
 [details="Tier 2"]
-
 # Tier 2
 
 Ascending further, Tier 2s are granted the powerful PBST Rifle.
@@ -539,7 +512,7 @@ Pass the Tier 2 Evaluation
 
 *Phase 2:* Fans Entrance – Within 30 seconds, destroy the TMS sentry in fans without dying. You will be outside of the fans room, but you will enter the fans room afterwards. The door will be locked after you enter. The Tier 2 loadout will be provided along with the regular speed coil. You will have 150 health. You may use any strategy available to you. You may retry this once.
 
-*Phase 3:* [Quiz](https://www.roblox.com/games/17183476605/PBST-Quiz-Hub) 
+*Phase 3:* [Quiz](https://www.roblox.com/games/17183476605/PBST-Quiz-Hub)
 
 You will be required to get at least 7 questions correct out of 8 given to pass
 
@@ -564,7 +537,6 @@ Pass Consensus Check (This can take up to 48 hours to complete)
 [/details]
 
 [details="Tier 3"]
-
 # Tier 3
 
 This is the final rank that can be earned by meeting point requirements. They have proven themselves to be capable Security Officers able to patrol Pinewood facilities with lethal weapons on their own.
@@ -583,7 +555,7 @@ Pass the Tier 3 Evaluation
 
 *Phase 2:* RP Entrance – Within 60 seconds, destroy the TMS sentry and enter the RP chamber without dying. The sentry will be covered with a damage field. You may not stray outside of RP (past the yellow line that marks the entrance). The Tier 3 loadout will be provided along with the hyper speed coil, speed coil, and gamepass jetpacks. You will have 150 health. You may use any strategy available. You may retry this once.
 
-*Phase 3*: [Quiz](https://www.roblox.com/games/17183476605/PBST-Quiz-Hub) 
+*Phase 3*: [Quiz](https://www.roblox.com/games/17183476605/PBST-Quiz-Hub)
 
 You will be required to get at least 9 questions correct out of 10 given to pass
 
@@ -614,7 +586,6 @@ After the full evaluation is done, a proper consensus check will take place by E
 [/details]
 
 [details="Elite Tier"]
-
 # Elite Tier
 
 Elite Tier is the first rank within Security offering the privilege of hosting official pointed PBST patrols. This rank is trusted with much, much more authority and trust than the average Tier 3 member. Elite Tiers are expected to show amazing role-model behaviour to the lower ranks.
@@ -668,20 +639,20 @@ Handpicked for a Elite Tier Evaluation:
 [/details]
 
 [details="Special Defense"]
-
 # Special Defense
 
 Special Defense is the sixth achievable rank within Security and is first HR rank within the group. They represent the exemplary members of the group and are given the permission to organize PBST trainings, tournaments as well as moderation access in the Communication Server.
 
 **Requirements:**
 
-You must first be Elite Tier.   
-Must have full security on all accounts (Communications and Roblox)   
-Be in the communication server at any and all times. Unless permission has been given by a Trainer to (temporarily) leave the server.   
+You must first be Elite Tier.
+Must have full security on all accounts (Communications and Roblox)
+Be in the communication server at any and all times. Unless permission has been given by a Trainer to (temporarily) leave the server.
 
 Handpicked for a Special Defense Evaluation
 
 **-** Successfully complete 4 sections quiz which involves an array of questions about hosting, moderation, admin use, etc:
+
 * Quiz consists of 8 questions split into 4 sections that cover various aspects such as: general knowledge, handbook knowledge, moderator knowledge and Kronos commands knowledge. There is no pass rate for them, it fully depends if Trainers and above are satisfied with your answers
 
 **-** Successfully hosting a training
@@ -716,7 +687,7 @@ Handpicked for a Special Defense Evaluation
 
 * Ability to host official trainings
 
-* Issue Room Restrictions 
+* Issue Room Restrictions
 
 * Moderation powers in PBST training facilities.
 
@@ -735,7 +706,6 @@ Handpicked for a Special Defense Evaluation
 [/details]
 
 [details="Trainer"]
-
 # Trainer
 
 The second HR rank within PBST. This rank is the leadership rank that under command of HoS is to handle evaluations, promotions/demotions, points, and more. Trainers propose any and all group-changing votes, policies and changes.
@@ -807,9 +777,9 @@ Nomination vote by a Trainer+, majority vote must be reached before being promot
 [/details]
 
 [details="Head of Security"]
-
 # Head of Security
-The third HR rank within PBST, it is also final achievable rank within the group. It is essentially the leader of PBST and is currently held by yoshifan0312. 
+
+The third HR rank within PBST, it is also final achievable rank within the group. It is essentially the leader of PBST and is currently held by yoshifan0312.
 Head of Security along with Trainers manages the group and represents good image of PBST by attending as much events as he can.
 
 **Requirements:**
@@ -819,6 +789,7 @@ Handpicked by Tokaisho
 Same as Trainer
 
 **Permissions:**
+
 * All of the Trainer permissions, +
 
 * Full authority over all members below him,
@@ -829,7 +800,6 @@ Same as Trainer
 
 * Overall being responsible for all changes done to the group.
 
-
 [/details]
 
 ---
@@ -839,7 +809,6 @@ Same as Trainer
 There are a wide and unique variety of events hosted by PBST in which one can attain points from. These events are planned out and scheduled well in advance.
 
 [details="Training"]
-
 Trainings are common events organized by rank Special Defense and Trainers. In most cases you can expect to earn up to 5 points during these events. Simply put, the better you perform, the more points you earn. Trainings can be of any length, however, they usually fit into the range of 30-60 minutes.
 
 XYLEM Builder+ may host PBST trainings with permission from Trainer+.
@@ -861,14 +830,13 @@ Intentionally disrupting the training as an attendee can lead to severe conseque
 [/details]
 
 [details="Tournament"]
-
 Think you got what it takes to win an intense, competitive event? Be sure to join a PBST Tournament.
 
 The winner attains 7 PBST points and a special “Tournament Winner” role in our communications server for a month until the next tournament’s winner.
 
 Attendees who do not win the tournament stand to gain up to 6 PBST points from the event.
 
-After winning a tournament, you cannot win the role again for the next 2 tournaments. 
+After winning a tournament, you cannot win the role again for the next 2 tournaments.
 
 Currently, there are two types of tournaments: the obby tournament and the combat tournament. Although they may vary, the tournaments are traditionally hosted at these times:
 
@@ -879,20 +847,19 @@ In very rare circumstances, tournament event times can change at any time.
 [/details]
 
 [details="Patrol"]
-
 Patrols are common events organized by rank Elite Tiers+ where you attempt to stabilize the core and maintain security in the facility in a group/team setting. TMS may or may not attempt to prevent your objectives. Pay attention to your event host and follow their instructions.
 
 All patrols must be between 15 minutes (the minimum length) and 60 minutes (the maximum length).
 
 The point distribution is as follows:
 
-- 15 minutes - 2 base points
+* 15 minutes - 2 base points
 
-- 30 minutes - 3 base points
+* 30 minutes - 3 base points
 
-- 45 minutes - 4 base points
+* 45 minutes - 4 base points
 
-- 60 minutes - 5 base points
+* 60 minutes - 5 base points
 
 There can be an additional 1-2 points extra as a bonus for those who show an amazing performance and communication.
 
@@ -901,8 +868,7 @@ Pay attention to your event host and follow their instructions.
 [/details]
 
 [details="Raid Responses"]
-
-Raid Responses are hosted by Elite Tiers+ in response to scheduled TMS raids. 
+Raid Responses are hosted by Elite Tiers+ in response to scheduled TMS raids.
 There are several types of raids with various objectives.
 
 On attendance PBST can receive a maximum of 6 points with up to 2 bonus points.
@@ -913,9 +879,9 @@ Elite Tier+ may choose to delegate leading of a given area to one or two Tier 3+
 
 **Meltdown / Freezedown Raid:** During Meltdown/Freezedown Raids, TMS will attempt to cause the core to explode. During meltdown raids, you must cool the core to the best of your ability, while during freezedown raids, you must attempt to heat the core.
 
-**Chaos Raid:** During Chaos Raids, TMS will attempt to cause the maximum amount of chaos throughout the facility, usually by igniting cargo boxes, radioactive waste, and derailing nuke trains. As PBST, your task is to counter said chaos and eliminate its causes. 
+**Chaos Raid:** During Chaos Raids, TMS will attempt to cause the maximum amount of chaos throughout the facility, usually by igniting cargo boxes, radioactive waste, and derailing nuke trains. As PBST, your task is to counter said chaos and eliminate its causes.
 
-**Incursion Raid:** During Incursions Raids, TMS will storm to a specified area and attempt to hold it. As PBST, your task is to converge upon said location and attempt to counter the TMS threat. They can be hosted as any levelled raid.
+**Incursion Raid:** During Incursions Raids, TMS will storm to a specified area and attempt to hold it. As PBST, your task is to converge upon said location and attempt to counter the TMS threat.
 
 **Mega Raid:** Mega Raids are rare events hosted by TMS, hosted a couple of times yearly, where multiple servers are raided at the same time. PBST must give a good defense in all of these servers.
 
@@ -926,12 +892,11 @@ A reminder that TMS Raids are still a main event of TMS and not PBST's. PBST pur
 [/details]
 
 [details="Survivor Runs"]
-
 TMS may do a post-meltdown/freezedown objective called a Survivor Run. There are two types of Survivor Runs, a Yes-Survivor-Run (YSR) and a No-Survivor-Run (NSR).
 
 **YSR:**
 
-TMS will stop attacking PBST and attempt to help visitors escape in rockets. Whenever a meltdown/freezedown begins, a YSR is AUTOMATICALLY IN-EFFECT for the duration of the meltdown/freezedown and you may NOT attack TMS. 
+TMS will stop attacking PBST and attempt to help visitors escape in rockets. Whenever a meltdown/freezedown begins, a YSR is AUTOMATICALLY IN-EFFECT for the duration of the meltdown/freezedown and you may NOT attack TMS.
 
 As PBST: attacking TMS during a meltdown/freezedown without provocation will be considered RKing.
 
@@ -941,18 +906,16 @@ TMS will attempt to prevent anyone from escaping the facility. Authorized by Inq
 
 As PBST: In addition to launching the rockets, safeguard visitors headed to the evacuation rockets.
 
-Survivor runs remain in effect until the meltdown/freezedown sequence ends. 
-
+Survivor runs remain in effect until the meltdown/freezedown sequence ends.
 
 [/details]
 
 [details="PET Patrol Support"]
-
 A while ago, PET introduced a new event in which PET responded to our patrols to give us assistance, and now we're returning the favor.
 
 This event can be hosted by Elite Tier+, where PBST's role is to assist PET patrols by handling core controls and fighting TMS while PET are busy with handling whatever fires and chaos occurs.
 
-PET Patrol Supports will not be announced until PET announces on their channels to start joining their patrol. You can attain 1 base point for attending the event in addition to 1 bonus points for 2 people at most. 
+PET Patrol Supports will not be announced until PET announces on their channels to start joining their patrol. You can attain 1 base point for attending the event in addition to 1 bonus points for 2 people at most.
 
 In addition you are now allowed to kill neutrals causing chaos during PET patrols without giving a warning, before the change it was just during TMS events.
 
@@ -961,12 +924,11 @@ PET Mega Patrols are rare events hosted by PET, hosted a couple of times yearly.
 [/details]
 
 [details="Mass Evaluations"]
-
 Mass evaluations are events hosted by Trainers which allow multiple attendees to be evaluated for a Tier rank.
 
 Attendees must meet the requirements for the evaluation they are taking. For example, Cadets attending a mass evaluation must have at least 75 points.
 
-Players can attend a scheduled mass evaluation if they do not want to (or are unable to) schedule a one-on-one evaluation with a Trainer.
+Players can attend a scheduled mass evaluation if they do not want to (or are unable to) schedule a one-on-one evaluation with a Trainer. Mass evaluations can occur at any time, but they are also hosted every Saturday from 18:00 to 18:30 UTC.
 
 Mass evaluations are only done for combat and simulation phases. Complete the quiz phase at the [PBST Quiz Hub.](https://www.roblox.com/games/17183476605/PBST-Quiz-Hub)
 
@@ -975,7 +937,6 @@ Mass evaluations are only done for combat and simulation phases. Complete the qu
 **Special Events:**
 
 [details="Mega Trainings"]
-
 A very special kind of training exists called the Mega Training. This is where a very large group of Security members rally up and train in multiple servers hosted by a Special Defense+. These events are uncommon but yield a *large* amount of points.
 
 * During those events Trainers can host their section of Mega Training at any game
@@ -1013,8 +974,7 @@ All hosts regardless of rank are expected to follow the hosting rules. Seen belo
 
 * Response events (TMS/PET) and PBST mass evaluations are exempt from all aforementioned rules
 
-*Trainers may be consulted for case-by-case exemptions to hosting rules.
----
+## \*Trainers may be consulted for case-by-case exemptions to hosting rules.
 
 <div align="center"><h1>Global Rules</h1></div>
 
@@ -1044,18 +1004,16 @@ By committing any of the mentioned rules while also being on-duty for PBST, you 
 
 Have you proven to be a very competent and skillful member? You may be eligible for some rewards that PBST has to offer.
 
-
 ![PBST defenders role logo|500x500, 10%](upload://cR29fX66CEj39p93yDte6F84zvn.png) **Defender of the Week:**
 
 Upon seeing someone showing outstanding performance during events such as Patrols and Raids over the course of a week, an event host can nominate said person for the Defender of the Week reward. The reward gives you a prefix on your rank tag and a silver role in the communications server as well as access to a special chat for winners and boosters.
 
-- Only people between Cadet–Tier 3 can obtain this reward
+* Only people between Cadet–Tier 3 can obtain this reward
 
--  Those who achieve the reward carry it for 1 week
+* Those who achieve the reward carry it for 1 week
 
-- There is one Defender of the Week per week
+* There is one Defender of the Week per week
 
-	
 ![image|420x420, 10%](upload://mmV7Im4dIqgGpScRj18e3Hl6Gmt.png) **Tournament Winner:**
 
 Won a PBST tournament? Flex your win with the Tournament Winner reward. This role is given when one successfully manages to attain 1st place in a tournament. After winning you will keep role for entire month but you won't be able to win the same type of tournament for the next 2 tournaments.
@@ -1065,7 +1023,6 @@ Won a PBST tournament? Flex your win with the Tournament Winner reward. This rol
 <div align="center"><h1>Groups you may encounter</h1></div>
 
 [details="The Mayhem Syndicate"]
-
 [The Mayhem Syndicate](https://www.roblox.com/groups/4890641/The-Mayhem-Syndicate#!/about) is the official raiding group of PB. They will almost always be a common adversary for PBST. Certain rules need to be followed when dealing with the Syndicates.
 
 Any TMS member **with the red ranktag and official uniform** are to be killed on sight immediately. This rule, however, is voided if said TMS member is located in the spawn area, the PET HQ, PBST room or the TMS hideout. However, if said TMS member is running to these areas with the intention of running away from an already occuring fight, you are free to kill them in those areas. On top of that, you cannot kill a TMS member headed to get their loadouts and items from the PET HQ.
@@ -1085,7 +1042,6 @@ Inquisitors have the same uniform override permissions as Special Defense for th
 [/details]
 
 [details="Pinewood Emergency Team"]
-
 [Pinewood Emergency Team](https://www.roblox.com/groups/2593707/Pinewood-Emergency-Team#!/about) is the official emergency response group of PB. They are a specialised group of respondents working in teams in order to effectively patrol and prevent disasters such as fires, blackouts, etc at Pinewood Computer Core and other games.
 
 Very often, PET will work very hand-in-hand with PBST in ensuring PB facilities are safe at all times. PBST are expected to protect PET members from gunfire, especially during a Patrol Support session.
