@@ -1,4 +1,4 @@
-yoshifan0312 | 2026-11-25 17:03:29 UTC | #1
+yoshifan0312 | 2026-12-23 22:39:54 UTC | #1
 
 <div align="center">
 
@@ -15,9 +15,8 @@ PBST is the private paramilitary force of Pinewood Builders. PBST protects the f
 We band together as a team, together we are an unstoppable force.
 
 **🛡️Fear No Evil**
-`Last Update:` 25 November
--Added On-Duty Poster
--Added weekly Mass Evaluations
+`Last Update:` 23 December
+-Updated evaluations (removed speed coil + gamepass items)
 
 <div align="center"><h1>General Reminders</h1></div>
 
@@ -467,9 +466,9 @@ Pass the Tier 1 Evaluation
 
 **Evaluation:** Hosted at PBCC
 
-*Phase 1:* Core Simulation – Utilize all controls to achieve any stable combo within 60 seconds. The hyper speed coil, speed coil, and gamepass jetpacks will be provided.
+*Phase 1:* Core Simulation – Utilize all controls to achieve any stable combo within 60 seconds. The hyper speed coil and credit jetpack will be provided.
 
-*Phase 2:* E-Coolant – Raise all three e-coolant rods to the green levels in 60 seconds and maintain it until time runs out. The regular speed coil will be provided.
+*Phase 2:* E-Coolant – Raise all three e-coolant rods to the green levels in 75 seconds and maintain it until time runs out.
 
 *Phase 3:* Quiz - You will need to get at least 6 questions right out of a given 8 questions. Quiz will range from handbook knowledge to certain scenarios etc
 
@@ -508,9 +507,9 @@ Pass the Tier 2 Evaluation
 
 **Evaluation:** Hosted at PBCC
 
-*Phase 1:* Core Simulation – Within 60 seconds, set the core so it will either heat or cool in temperature by X degrees every 8 seconds. You will only be in the core, and not outside of it. You can monitor this using the core temperature display built into the red desk at core. The hyper speed coil, speed coil, and gamepass jetpacks will be provided.
+*Phase 1:* Core Simulation – Within 60 seconds, set the core so it will either heat or cool in temperature by X degrees every 8 seconds. You will only be in the core, and not outside of it. You can monitor this using the core temperature display built into the red desk at core. The hyper speed coil and credit jetpack will be provided.
 
-*Phase 2:* Fans Entrance – Within 30 seconds, destroy the TMS sentry in fans without dying. You will be outside of the fans room, but you will enter the fans room afterwards. The door will be locked after you enter. The Tier 2 loadout will be provided along with the regular speed coil. You will have 150 health. You may use any strategy available to you. You may retry this once.
+*Phase 2:* Fans Entrance – Within 30 seconds, destroy the TMS sentry in fans without dying. You will be outside of the fans room, but you will enter the fans room afterwards. The door will be locked after you enter. The Tier 2 loadout will be provided. You will have 150 health. You may use any strategy available to you. You may retry this once.
 
 *Phase 3:* [Quiz](https://www.roblox.com/games/17183476605/PBST-Quiz-Hub)
 
@@ -551,9 +550,9 @@ Pass the Tier 3 Evaluation
 
 **Evaluation:** Hosted at PBCC
 
-*Phase 1:* Stabilization – Within 150 seconds, stabilize the temperature at X degrees. The hyper speed coil, speed coil, and gamepass jetpacks will be provided.
+*Phase 1:* Stabilization – Within 150 seconds, stabilize the temperature at X degrees. The hyper speed coil and credit jetpack will be provided.
 
-*Phase 2:* RP Entrance – Within 60 seconds, destroy the TMS sentry and enter the RP chamber without dying. The sentry will be covered with a damage field. You may not stray outside of RP (past the yellow line that marks the entrance). The Tier 3 loadout will be provided along with the hyper speed coil, speed coil, and gamepass jetpacks. You will have 150 health. You may use any strategy available. You may retry this once.
+*Phase 2:* RP Entrance – Within 60 seconds, destroy the TMS sentry and enter the RP chamber without dying. The sentry will be covered with a damage field. You may not stray outside of RP (past the yellow line that marks the entrance). The Tier 3 loadout will be provided along with the hyper speed coil and credit jetpack. You will have 150 health. You may use any strategy available. You may retry this once.
 
 *Phase 3*: [Quiz](https://www.roblox.com/games/17183476605/PBST-Quiz-Hub)
 
